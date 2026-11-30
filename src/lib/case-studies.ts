@@ -12,7 +12,7 @@ export const caseStudies = [
       { id: "process", label: "Working together in Miro" },
       { id: "reflection", label: "Reflection" },
     ],
-    label: "Assignment 1",
+    label: "Web Anatomy Breakdown",
   },
   {
     slug: "assignment-2",
@@ -24,7 +24,7 @@ export const caseStudies = [
       { id: "process", label: "Process" },
       { id: "reflection", label: "Reflection" },
     ],
-    label: "Assignment 2",
+    label: "Information Architecture",
   },
   {
     slug: "project-1",
@@ -38,7 +38,7 @@ export const caseStudies = [
       { id: "visuals", label: "Visual direction & components" },
       { id: "reflection", label: "Reflection & outcomes" },
     ],
-    label: "Project 1",
+    label: "Dieter Rams Research",
   },
   {
     slug: "project-2",
@@ -55,7 +55,7 @@ export const caseStudies = [
       { id: "process", label: "Process & development" },
       { id: "reflection", label: "Reflection & outcomes" },
     ],
-    label: "Project 2",
+    label: "Ad Council Campaign",
   },
   {
     slug: "project-3",
@@ -69,7 +69,7 @@ export const caseStudies = [
       { id: "process", label: "Process & development" },
       { id: "reflection", label: "Reflection & outcomes" },
     ],
-    label: "Project 3",
+    label: "Extended Reality Book",
   },
 ] as const;
 export type CaseStudySlug = (typeof caseStudies)[number]["slug"];

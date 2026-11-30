@@ -7,8 +7,8 @@ const aboutContent = {
   // EDIT HERE: Write your About page in short paragraphs.
   // Each set of quotation marks becomes one paragraph on the page.
   paragraphs: [
-    "I am a South Carolina-based artist beginning my junior year at the University of South Carolina, where I study Studio Art with a concentration in graphic design and illustration, and a second major in Neuroscience. I am interested in the impact art has on the brain, health, and well-being.",
-    "My inspiration ranges from painters like Hilma af Klint to the Polish School of Posters. Color and boldness are central to my work, though I also enjoy the restraint of simple black-and-white compositions. I am especially drawn to the interaction between illustrated elements and design elements.",
+    "I am a South Carolina-based artist studying Studio Art and Design at the University of South Carolina, with a concentration in graphic design and illustration and a second major in Neuroscience. I am interested in how art and creativity influence the brain, health, and well-being.",
+    "My inspiration ranges from the paintings of Hilma af Klint to the Polish School of Posters. Bold color is central to my work, though I also enjoy the restraint of simple black-and-white compositions. I am especially drawn to the ways illustration and graphic design can work together.",
   ],
 };
 
@@ -29,10 +29,7 @@ export default function AboutPage() {
       <div className="grid gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(320px,0.55fr)] lg:items-start">
         <section className="space-y-10">
           <header className="max-w-3xl">
-            <p className="mb-3 text-sm uppercase tracking-[0.18em] text-[var(--color-text-secondary)]">
-              About
-            </p>
-            <h1 className="mb-6">Maja Jerzmanowska</h1>
+            <h1 className="mb-6">Digital Designer and Illustrator</h1>
           </header>
 
           <div className="max-w-3xl space-y-6 border-t border-[var(--color-accent-secondary)] pt-6">
