@@ -3017,3 +3017,25 @@
 .case-study {
   font-family: var(--font-body), Arial, sans-serif;
 }
+
+/* Match the header and gallery's max-w-7xl / px-6 md:px-8 container. */
+.case-study .case-content,
+.case-study .case-switch {
+  max-width: 80rem;
+  padding-inline: 1.5rem;
+}
+
+.case-study .section-nav {
+  padding-inline: max(1.5rem, calc((100% - 77rem) / 2));
+}
+
+@media (min-width: 768px) {
+  .case-study .case-content,
+  .case-study .case-switch {
+    padding-inline: 2rem;
+  }
+
+  .case-study .section-nav {
+    padding-inline: max(2rem, calc((100% - 76rem) / 2));
+  }
+}
