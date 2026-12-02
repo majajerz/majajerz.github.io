@@ -1,4 +1,4 @@
-import Link from "next/link";
+import CaseStudyLink from "../CaseStudyLink";
 import CaseImage from "../CaseImage";
 import ProcessMosaic from "../ProcessMosaic";
 export default function Project3() {
@@ -204,9 +204,7 @@ export default function Project3() {
         </p>
       </section>
       <div className="end">
-        <Link href="/case-studies/project-2/" style={{ color: "black" }}>
-          {"← Project 2"}
-        </Link>
+        <CaseStudyLink slug="project-2" direction="previous" />
         <a href="#top" style={{ color: "black" }}>
           {"↑ Back to top"}
         </a>

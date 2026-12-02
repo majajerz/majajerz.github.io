@@ -1,4 +1,4 @@
-import Link from "next/link";
+import CaseStudyLink from "../CaseStudyLink";
 import CaseImage from "../CaseImage";
 export default function Assignment1() {
   return (
@@ -99,9 +99,7 @@ export default function Assignment1() {
         <a href="#" style={{ color: "black" }}>
           {"↑ Back to top"}
         </a>
-        <Link href="/case-studies/assignment-2/" style={{ color: "black" }}>
-          {"Assignment 2 →"}
-        </Link>
+        <CaseStudyLink slug="assignment-2" direction="next" />
       </div>
     </div>
   );

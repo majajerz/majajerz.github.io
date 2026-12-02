@@ -1,4 +1,4 @@
-import Link from "next/link";
+import CaseStudyLink from "../CaseStudyLink";
 import CaseImage from "../CaseImage";
 import ProcessMosaic from "../ProcessMosaic";
 export default function Project2() {
@@ -376,8 +376,8 @@ export default function Project2() {
       </section>
       <div className="end">
         <a href="#top">{"↑ Back to top"}</a>
-        <Link href="/case-studies/project-1/">{"← Project 1"}</Link>
-        <Link href="/case-studies/project-3/">{"Project 3 →"}</Link>
+        <CaseStudyLink slug="project-1" direction="previous" />
+        <CaseStudyLink slug="project-3" direction="next" />
       </div>
     </div>
   );
