@@ -22,7 +22,7 @@ export default function ArtworkCard({ artwork, onClick }: ArtworkCardProps) {
           onClick();
         }
       }}
-      aria-label={`View ${artwork.title}`}
+      aria-label={`${artwork.videoSrc ? "Play" : "View"} ${artwork.title}`}
       style={{
         aspectRatio: `${artwork.width}/${artwork.height}`
       }}
@@ -40,6 +40,16 @@ export default function ArtworkCard({ artwork, onClick }: ArtworkCardProps) {
           className="object-cover transition-opacity duration-300"
           style={{ border: 'none', height: '100%', width: '100%' }}
         />
+
+        {artwork.videoSrc && (
+          <span className="absolute inset-0 flex items-center justify-center pointer-events-none" aria-hidden="true">
+            <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/90 text-black shadow-sm transition-transform group-hover:scale-110 group-focus-visible:scale-110">
+              <svg viewBox="0 0 24 24" fill="currentColor" className="h-6 w-6 translate-x-0.5">
+                <path d="M8 5v14l11-7z" />
+              </svg>
+            </span>
+          </span>
+        )}
 
         {/* White Overlay on Hover with Simplified Metadata */}
         <div className="absolute inset-0 bg-white/15 opacity-0 group-hover:opacity-100 transition-opacity duration-300">

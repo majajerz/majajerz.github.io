@@ -9,6 +9,7 @@ export interface Artwork {
   height: number;
   description?: string;
   caseStudyHref?: string;
+  videoSrc?: string;
 }
 
 // Placeholder blur data URL (tiny gray placeholder)
@@ -257,6 +258,18 @@ export const finishedArtwork: Artwork[] = [
 
 // Sketches and work-in-progress for the Sketchbook page
 const newSketchbookArtwork: Artwork[] = [
+  {
+    id: "sketch-freshman-year-selfies",
+    title: "Freshman Year Selfies",
+    year: 2025,
+    medium: "Watercolor and Ink",
+    description: "Self-portraits made during summer 2025.",
+    imageSrc: "/images/sketchbook/freshman-year-selfies.jpg",
+    videoSrc: "/videos/sketchbook/freshman-year-selfies.mp4",
+    blurDataUrl: "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAsICAoIBwsKCQoNDAsNERwSEQ8PESIZGhQcKSQrKigkJyctMkA3LTA9MCcnOEw5PUNFSElIKzZPVU5GVEBHSEX/2wBDAQwNDREPESESEiFFLicuRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUVFRUX/wAARCAAMAAcDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwC7PpcWn6Qy+cJUVgAuwADPNFQahqEk2mTIUjALIcgHP86K55yaZ1U0mj//2Q==",
+    width: 720,
+    height: 1280,
+  },
   {
     id: "sketch-the-auditory-pathway",
     title: "The Auditory Pathway",

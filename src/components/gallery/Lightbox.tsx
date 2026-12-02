@@ -39,6 +39,9 @@ export default function Lightbox({ artwork, allArtwork, onClose }: LightboxProps
     (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         onClose();
+      } else if (e.target instanceof HTMLVideoElement) {
+        // Let native video controls handle seeking and volume keys.
+        return;
       } else if (e.key === "ArrowLeft") {
         handlePrev();
       } else if (e.key === "ArrowRight") {
@@ -142,21 +145,46 @@ export default function Lightbox({ artwork, allArtwork, onClose }: LightboxProps
         </button>
       )}
 
-      {/* Image Container */}
+      {/* Artwork and caption */}
       <div
-        className="relative max-w-[90vw] max-h-[90vh]"
+        className="relative max-w-[80vw] max-h-[90dvh] overflow-y-auto"
         onClick={(e) => e.stopPropagation()}
       >
-        <Image
-          src={currentArtwork.imageSrc}
-          alt={currentArtwork.title}
-          width={currentArtwork.width}
-          height={currentArtwork.height}
-          placeholder="blur"
-          blurDataURL={currentArtwork.blurDataUrl}
-          className="object-contain max-h-[90vh] max-w-[90vw] w-auto h-auto"
-          priority
-        />
+        <figure className="flex flex-col items-center gap-3">
+          {currentArtwork.videoSrc ? (
+            <video
+              key={currentArtwork.id}
+              src={currentArtwork.videoSrc}
+              poster={currentArtwork.imageSrc}
+              width={currentArtwork.width}
+              height={currentArtwork.height}
+              controls
+              muted
+              playsInline
+              preload="metadata"
+              aria-label={currentArtwork.title}
+              className="object-contain max-h-[78dvh] max-w-[80vw] w-auto h-auto"
+            >
+              Your browser does not support video playback.
+              <a href={currentArtwork.videoSrc}>Download {currentArtwork.title}</a>
+            </video>
+          ) : (
+            <Image
+              src={currentArtwork.imageSrc}
+              alt={currentArtwork.title}
+              width={currentArtwork.width}
+              height={currentArtwork.height}
+              placeholder="blur"
+              blurDataURL={currentArtwork.blurDataUrl}
+              className="object-contain max-h-[78dvh] max-w-[80vw] w-auto h-auto"
+              priority
+            />
+          )}
+          <figcaption className="w-full text-center text-sm text-black">
+            <p className="font-bold">{currentArtwork.title}</p>
+            <p>{[currentArtwork.year, currentArtwork.medium].filter(Boolean).join(" · ")}</p>
+          </figcaption>
+        </figure>
       </div>
     </div>
   );
