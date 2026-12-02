@@ -3039,3 +3039,32 @@
     padding-inline: max(2rem, calc((100% - 76rem) / 2));
   }
 }
+
+/* Compact mobile case-study navigation, matching the approved preview. */
+.case-study-navigation { position: relative; }
+.case-study-next { display: none; }
+@media (max-width: 767px) {
+  .case-study .case-study-tabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    gap: 28px;
+    padding: 16px 56px 16px 24px;
+    scrollbar-width: none;
+  }
+  .case-study-tabs a { flex: 0 0 auto; white-space: nowrap; }
+  .case-study-tabs::-webkit-scrollbar,
+  .case-study .section-nav::-webkit-scrollbar { display: none; }
+  .case-study .section-nav { scrollbar-width: none; }
+  .case-study-next {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 48px;
+    color: #000;
+    background: linear-gradient(to right, rgb(255 255 255 / 0), #fff 28%);
+  }
+  .case-study-tabs a:focus-visible { outline-offset: 2px; }
+}

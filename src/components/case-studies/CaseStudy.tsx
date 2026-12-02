@@ -1,4 +1,4 @@
-import Link from "next/link";
+import CaseStudyNavigation from "./CaseStudyNavigation";
 import { caseStudies, type CaseStudySlug } from "@/lib/case-studies";
 import SectionNavigation from "./SectionNavigation";
 import Assignment1 from "./content/assignment-1";
@@ -15,22 +15,12 @@ const content = {
   "project-3": Project3,
 };
 
-export default function CaseStudy({ slug }: { slug: CaseStudySlug }) {
+export default function CaseStudy({ slug, navigation }: { slug: CaseStudySlug; navigation?: React.ReactNode }) {
   const study = caseStudies.find((item) => item.slug === slug)!;
   const Content = content[slug];
   return (
     <div className={`case-study case-study--${slug}`}>
-      <nav className="case-switch" aria-label="Case studies">
-        {caseStudies.map((item) => (
-          <Link
-            href={`/case-studies/${item.slug}/`}
-            key={item.slug}
-            aria-current={item.slug === slug ? "page" : undefined}
-          >
-            {item.label}
-          </Link>
-        ))}
-      </nav>
+      {navigation ?? <CaseStudyNavigation key={`menu-${slug}`} slug={slug} />}
       <SectionNavigation key={slug} sections={study.sections} />
       <Content />
     </div>
