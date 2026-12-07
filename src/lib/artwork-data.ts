@@ -19,14 +19,14 @@ const placeholderBlur =
 // Finished artwork for the main gallery
 export const finishedArtwork: Artwork[] = [
   {
-    id: "hfest-blue",
-    title: "Hfest Poster: Blue",
+    id: "hfest-poster",
+    title: "Hfest Poster",
     year: 2026,
     medium: "Digital poster design",
-    imageSrc: "/images/gallery/hfest-blue.jpg",
-    blurDataUrl: "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAiEAACAQQCAQUAAAAAAAAAAAABAgMABBESITFRBSJBQmH/xAAXAQADAQAAAAAAAAAAAAAAAAABBAUG/8QAHxEAAgEEAgMAAAAAAAAAAAAAAQIDAAQSIRETgaHB/9oADAMBAAIRAxEAPwB+T06RkLDRl6HxrTEcKW9oNyMEfUc81ekim2YuVRsZ9x7HioPNFLFHGHj2JPC99UGuJGfBjoH7SDzO64yHQ35rLvbkTwIjR8kA52pVGVZlfQEqBgfvmiirixIqngVpYLG36+MfZr//2Q==",
-    width: 1201,
-    height: 1600,
+    imageSrc: "/images/gallery/hfest-04.webp",
+    blurDataUrl: "data:image/jpeg;base64,/9j/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAwEBAAAAAAAAAAAAAAAAAAEEAgX/xAAnEAACAQIEBAcAAAAAAAAAAAABAhEAAwQFEjETFCFRFSIyQWFxkf/EABYBAQEBAAAAAAAAAAAAAAAAAAQBBv/EABwRAAICAgMAAAAAAAAAAAAAAAECABEDIQQSsf/aAAwDAQACEQMRAD8Amw+Du4jCcyAGDdN/SaWJy82sNzDXAWeCqyYE9Y27Gr8ra14VctlrdtkmGdo1jtG2/wB70s2v2myoW1ezrVpZUWD0+feqXZhRg3zu56udTkKj6QnE8gadMVplF1gG2gKYA/aKKSuloTSpwsAFBfZ//9k=",
+    width: 1800,
+    height: 2400,
   },
   {
     id: "steinberg-spread1",
