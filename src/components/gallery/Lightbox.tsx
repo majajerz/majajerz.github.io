@@ -159,6 +159,8 @@ export default function Lightbox({ artwork, allArtwork, onClose }: LightboxProps
               width={currentArtwork.width}
               height={currentArtwork.height}
               controls
+              loop={currentArtwork.videoLoop}
+              autoPlay={currentArtwork.videoAutoPlay}
               muted
               playsInline
               preload="metadata"
@@ -183,6 +185,7 @@ export default function Lightbox({ artwork, allArtwork, onClose }: LightboxProps
           <figcaption className="w-full text-center text-sm text-black">
             <p className="font-bold">{currentArtwork.title}</p>
             <p>{[currentArtwork.year, currentArtwork.medium].filter(Boolean).join(" · ")}</p>
+            {currentArtwork.credit && <p className="mt-1">{currentArtwork.credit}</p>}
           </figcaption>
         </figure>
       </div>

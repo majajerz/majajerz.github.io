@@ -10,6 +10,9 @@ export interface Artwork {
   description?: string;
   caseStudyHref?: string;
   videoSrc?: string;
+  videoLoop?: boolean;
+  videoAutoPlay?: boolean;
+  credit?: string;
 }
 
 // Placeholder blur data URL (tiny gray placeholder)
@@ -18,6 +21,20 @@ const placeholderBlur =
 
 // Finished artwork for the main gallery
 export const finishedArtwork: Artwork[] = [
+  {
+    id: "sfnc-conference",
+    title: "SFNC 2027 Conference",
+    year: 2026,
+    medium: "Conference identity study, work in progress",
+    imageSrc: "/images/gallery/sfnc-conference.jpg",
+    blurDataUrl: "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAIBAwX/xAAkEAACAQQBAgcAAAAAAAAAAAABAgMAERIhBBMxIkFCUXGBof/EABYBAQEBAAAAAAAAAAAAAAAAAAMABf/EABsRAAMAAgMAAAAAAAAAAAAAAAABEQISIVHw/9oADAMBAAIRAxEAPwDPsVYbUgd/Ff7olUMAGTXpYtu1VSieSNSYWVBvLGwtUvE0XGR1c3Pce1bOllDWDxVT590x157dMK0UbgACzXPl80r8vKPAwRWAIGjr9oop9UVP/9k=",
+    width: 1800,
+    height: 2400,
+    videoSrc: "/videos/gallery/sfnc-metro-arrivals.mp4",
+    videoLoop: true,
+    videoAutoPlay: true,
+    credit: "Motion implementation assisted by Codex.",
+  },
   {
     id: "hfest-poster",
     title: "Hfest Poster",
