@@ -19,6 +19,38 @@ const placeholderBlur =
 // Finished artwork for the main gallery
 export const finishedArtwork: Artwork[] = [
   {
+    id: "hfest-blue",
+    title: "Hfest Poster: Blue",
+    year: 2026,
+    medium: "Digital poster design",
+    imageSrc: "/images/gallery/hfest-blue.jpg",
+    blurDataUrl: "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAVABADASIAAhEBAxEB/8QAGAAAAgMAAAAAAAAAAAAAAAAAAAQCAwX/xAAiEAACAQQCAQUAAAAAAAAAAAABAgMABBESITFRBSJBQmH/xAAXAQADAQAAAAAAAAAAAAAAAAABBAUG/8QAHxEAAgEEAgMAAAAAAAAAAAAAAQIDAAQSIRETgaHB/9oADAMBAAIRAxEAPwB+T06RkLDRl6HxrTEcKW9oNyMEfUc81ekim2YuVRsZ9x7HioPNFLFHGHj2JPC99UGuJGfBjoH7SDzO64yHQ35rLvbkTwIjR8kA52pVGVZlfQEqBgfvmiirixIqngVpYLG36+MfZr//2Q==",
+    width: 1201,
+    height: 1600,
+  },
+  {
+    id: "steinberg-spread1",
+    title: "Steinberg Editorial Project: Opening Spread",
+    year: 2026,
+    medium: "Digital, scanned images",
+    description: "Editorial layout design using scanned images.",
+    imageSrc: "/images/gallery/steinberg-spread1.jpg",
+    blurDataUrl: "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAKABADASIAAhEBAxEB/8QAFwAAAwEAAAAAAAAAAAAAAAAAAQIDBf/EACQQAAEDAgQHAAAAAAAAAAAAAAEAAgMSQQQRIVEFBhMUIjGy/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwX/xAAZEQACAwEAAAAAAAAAAAAAAAAAIQMEERL/2gAMAwEAAhEDEQA/ALz8Ya7HDGujiDmS9u2OoiSg3I3vlssgtfUdD7ROvPrzfqn4T5+SCRYUKj6P/9k=",
+    width: 2200,
+    height: 1424,
+  },
+  {
+    id: "steinberg-spread12",
+    title: "Steinberg Editorial Project: Interior Spread",
+    year: 2026,
+    medium: "Digital, scanned images",
+    description: "Editorial layout design using scanned images.",
+    imageSrc: "/images/gallery/steinberg-spread12.jpg",
+    blurDataUrl: "data:image/jpeg;base64,/9j/2wBDABIMDRANCxIQDhAUExIVGywdGxgYGzYnKSAsQDlEQz85Pj1HUGZXR0thTT0+WXlaYWltcnNyRVV9hnxvhWZwcm7/2wBDARMUFBsXGzQdHTRuST5Jbm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm5ubm7/wAARCAAKABADASIAAhEBAxEB/8QAFAABAAAAAAAAAAAAAAAAAAAABv/EACEQAQABAwMFAQAAAAAAAAAAAAERAAIDBBMiEiExQWFx/8QAFQEBAQAAAAAAAAAAAAAAAAAAAwT/xAAaEQACAgMAAAAAAAAAAAAAAAAAAQMRBCEx/9oADAMBAAIRAxEAPwBevFJ+xREwae7Ol2osMO3Mpy648flMUNtY90FuXvRSvhZiJu90f//Z",
+    width: 2200,
+    height: 1424,
+  },
+  {
     id: "ad-council-project-1",
     caseStudyHref: "/case-studies/project-2/",
     title: "Ad Council Project #1",

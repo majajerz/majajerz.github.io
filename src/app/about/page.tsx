@@ -72,7 +72,13 @@ export default function AboutPage() {
                 {contact.email}
               </a>
               <p className="mt-5 mb-2 text-sm uppercase tracking-[0.16em]">Blog</p>
-              <a href="https://medium.com/@MajaJerzmanowska-ARTS347" target="_blank" rel="noopener noreferrer" className="text-base underline underline-offset-4">Read my ARTS 347 blog on Medium</a>
+              <a href="https://medium.com/@MajaJerzmanowska-ARTS347" target="_blank" rel="noopener noreferrer" className="inline-flex items-baseline gap-2 text-base underline underline-offset-4">
+                Read my ARTS 347 blog on Medium <span aria-hidden="true">↗</span>
+              </a>
+              <p className="mt-5 mb-2 text-sm uppercase tracking-[0.16em]">LinkedIn</p>
+              <a href="https://www.linkedin.com/in/maja-jerzmanowska-9892b72bb/" target="_blank" rel="noopener noreferrer" className="inline-flex items-baseline gap-2 text-base underline underline-offset-4">
+                Connect on LinkedIn <span aria-hidden="true">↗</span>
+              </a>
             </section>
           </div>
         </aside>
